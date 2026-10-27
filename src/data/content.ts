@@ -1,5 +1,5 @@
 // ALL site copy and links live here. Components render this — they never contain copy.
-// Source: Toby Qin - approved Common App and resume refresh (2026-10-11).
+// Source: Toby Qin - approved portfolio facts and publication updates (2026-10-26).
 
 export type ExperienceItem = {
   org: string
@@ -51,7 +51,7 @@ export const experience: ExperienceItem[] = [
     period: 'Jul 2025 – Present',
     bullets: [
       'Co-founded an international 501(c)(3) that has taught financial literacy to 10,000+ K-12 students through 100+ chapters in 20 states',
-      'Impacted 10,000+ students, generated 1,200,000+ social media impressions, and donated 43,000+ essential items to local families through community drives',
+      'Impacted 10,000+ students, generated 1,200,000+ social media views, and donated 43,000+ essential items to local families through community drives',
       'Advocating for earlier personal-finance instruction through a legislative proposal with Allen Buansi, planned for introduction in 2027',
     ],
   },
@@ -70,7 +70,7 @@ export const experience: ExperienceItem[] = [
     period: 'Apr 2026 – Present',
     bullets: [
       "Working with research mentor Michael Lynn, Cornell's Michael D. Johnson and Family Professor of Services Marketing Emeritus, on behavioral economics research about tipping",
-      'Co-first-authored a paper using 14,000+ point-of-sale transactions to study automatic gratuities and server pay, accepted for presentation at the 12th International Tourism and Hospitality Management Congress',
+      'First-authored a paper using 14,000+ point-of-sale transactions to study automatic gratuities and server pay, presented at the 12th International Tourism and Hospitality Management Congress (ITHMC 2026), October 21–25, 2026',
     ],
   },
   {
@@ -100,8 +100,8 @@ export const works: WorkItem[] = [
     kind: 'paper',
     description:
       'With Vrund Gurjar and research mentor Michael Lynn, I use 14,000+ point-of-sale transactions from a casual restaurant to study how automatic gratuities affect tipping and server pay.',
-    venue: 'Co-first-author preprint, SocArXiv (2026) · Accepted for presentation at the 12th International Tourism and Hospitality Management Congress',
-    paperUrl: 'https://doi.org/10.31235/osf.io/d2k4z_v1',
+    venue: 'Published in Journal of Applied Business, Taxation and Economics Research, 6(1), 1–13 (2026) · Presented at the 12th International Tourism and Hospitality Management Congress (ITHMC 2026), October 21–25, 2026',
+    paperUrl: 'https://doi.org/10.54408/jabter.v6i1.689',
   },
   {
     title: 'Rounding and the Bill-Size Gradient in Restaurant Tipping',
