@@ -50,8 +50,8 @@ export const experience: ExperienceItem[] = [
     role: 'President & Co-Founder',
     period: 'Jul 2025 – Present',
     bullets: [
-      'Co-founded an international 501(c)(3) that has taught financial literacy to 10,000+ K-12 students through 100+ chapters in 20 states',
-      'Impacted 10,000+ students, generated 1,200,000+ social media views, and donated 43,000+ essential items to local families through community drives',
+      'Co-founded an international 501(c)(3) that has taught financial literacy to 12,000+ K-12 students through 170+ chapters in 25+ states',
+      'Impacted 12,000+ students, generated 1,200,000+ social media views, and donated 53,000+ school supplies and essential items to local families through community drives',
       'Advocating for earlier personal-finance instruction through a legislative proposal with Allen Buansi, planned for introduction in 2027',
     ],
   },
