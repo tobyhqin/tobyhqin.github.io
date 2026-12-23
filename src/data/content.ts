@@ -50,8 +50,8 @@ export const experience: ExperienceItem[] = [
     role: 'President & Co-Founder',
     period: 'Jul 2025 – Present',
     bullets: [
-      'Co-founded an international 501(c)(3) that has taught financial literacy to 12,000+ K-12 students through 170+ chapters in 25+ states',
-      'Impacted 12,000+ students, generated 1,200,000+ social media views, and donated 53,000+ school supplies and essential items to local families through community drives',
+      'Co-founded an international 501(c)(3) that has taught financial literacy to 12,000+ K-12 students through 170+ chapters in 25 states',
+      'Impacted 12,000+ students, generated 1,750,000+ social media views, and donated 53,000+ school supplies and essential items to local families through community drives',
       'Advocating for earlier personal-finance instruction through a legislative proposal with Allen Buansi, planned for introduction in 2027',
     ],
   },
@@ -70,7 +70,7 @@ export const experience: ExperienceItem[] = [
     period: 'Apr 2026 – Present',
     bullets: [
       "Working with research mentor Michael Lynn, Cornell's Michael D. Johnson and Family Professor of Services Marketing Emeritus, on behavioral economics research about tipping",
-      'First-authored a paper using 14,000+ point-of-sale transactions to study automatic gratuities and server pay, presented at the 12th International Tourism and Hospitality Management Congress (ITHMC 2026), October 21–25, 2026',
+      'Co-first-authored a paper using 14,000+ point-of-sale transactions to study automatic gratuities and server pay, presented at the 12th International Tourism and Hospitality Management Congress (ITHMC 2026), October 21–25, 2026',
     ],
   },
   {
